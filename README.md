@@ -217,6 +217,7 @@ Once you're comfortable with the basics, explore the full list below. Every reso
 
 ### Deployment
 
+- **[beta]** [Agent Barn](https://github.com/aai-labs/agent-barn) by [aai-labs](https://github.com/aai-labs) — Self-hosted control plane that runs Hermes and OpenClaw runtimes for a whole team on Kubernetes with Helm: Slack, Teams, Telegram, Discord and email access, with every conversation, tool call, log and cost recorded. Apache-2.0.
 - **[beta]** [hermes-agent-docker](https://github.com/xmbshwll/hermes-agent-docker) by [xmbshwll](https://github.com/xmbshwll) — Minimal Docker sandbox image for Hermes. Pull, run, done.
 - **[beta]** [hermes-agent-template](https://github.com/Crustocean/hermes-agent-template) by [Crustocean](https://github.com/Crustocean) — Production-ready Docker image for cloud Hermes deployments. Infrastructure wiring pre-configured.
 - **[experimental]** [portainer-stack-hermes](https://github.com/ellickjohnson/portainer-stack-hermes) by [ellickjohnson](https://github.com/ellickjohnson) — Docker Compose + Portainer + ttyd web terminal. Deploy Hermes and reach it from any browser.
