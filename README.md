@@ -224,6 +224,7 @@ Once you're comfortable with the basics, explore the full list below. Every reso
 - **[beta]** [RestlessAgents](https://restlessagents.com/) by [Tom Oehlrich](https://github.com/tomoehlrich) — Comparison directory for managed and self-hosted VPS hosting options across OpenClaw and Hermes Agent.
 - **[production]** [SEAOTTER](https://seaotter.dev/) by [Ryan Martin](https://github.com/Ryan-Ray-Martin) — Managed Hermes hosting on Google Cloud (seaotter.dev, not seaotter.ai): isolated agents, MCP from Cursor/Claude/Codex, 14-day Hobby trial then $69/mo, no VPS or SSH.
 - **[beta]** [evey-setup](https://github.com/42-evey/evey-setup) by [42-evey](https://github.com/42-evey) — One-command bootstrap from a fresh clone to a working multi-platform Hermes deployment: free models, 29 plugins pre-wired, gateway configured. Not a fork — an opinionated setup script.
+- **[beta]** [HighClaws](https://github.com/highclaws-com/highclaws-core) by [highclaws-com](https://github.com/highclaws-com) — Open-source cloud sandboxes for Hermes agents on Proxmox (bare metal or a spare PC): web console, a browser shared with the agent, automatic backups, a thin CLI with private tunnel, and multi-tenant billing.
 
 <br>
 
